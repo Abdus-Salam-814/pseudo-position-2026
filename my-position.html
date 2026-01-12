@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>position</title>
+
+    <style>
+        .swim-container{
+            position: relative;
+            border: 2px solid peru;
+        }
+        .box{
+            border: 2px dotted plum;
+            width: 200px;
+        }
+        /* .ring{
+            position: relative;
+            left: 50px;
+            top: 30px;
+            
+        } */
+         /* .ring{
+            position: absolute;
+            top: 40px;
+            left: 100px;
+         } */
+         .ring{
+            position: fixed;
+            top: -0px;
+    
+         }
+         /* .ring{
+            position: sticky;
+            top: 0px;
+           
+         } */
+          .dummy{
+           width: 200px;
+           height: 200px;
+           border: 1px solid tomato;
+          }
+          .dummy:nth-child(2n){
+            color: purple;
+            background-color: blueviolet;
+         }
+          .dummy:nth-child(2n+1){
+            color: purple;
+            background-color: purple;
+         }
+         li:nth-child(3n+2){
+            background-color: blueviolet;
+         } 
+
+         /* .ring{
+            position: sticky;
+         } */
+    </style>
+
+</head>
+<body>
+    <h1>Css Position</h1>
+    <ol>
+        <!-- Flow Related -->
+        <li>Static</li>
+        <li>Relative</li>
+        <li>Absolute <span>Will also it's own position and will move based on the root.</span></li>
+        <!-- Scroll related -->
+        <li>Fixed</li>
+        <li>sticky</li>
+    </ol>
+    <div class="swim-container">
+        <div class="box boy"><img src="swim/boy.svg" alt=""></div>
+        <div class="box ring"><img src="./swim/ring.svg" alt=""></div>
+        <div class="box water"><img src="./swim/water.svg" alt=""></div>
+
+
+<div class="parent-container">
+    
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+        <div class="dummy"></div>
+</div>
+
+<ul class="parent-container">
+    <li>items-1</li>
+    <li>items-2</li>
+    <li>items-3</li>
+    <li>items-4</li>
+    <li>items-5</li>
+    <li>items-6</li>
+    <li>items-7</li>
+    <li>items-8</li>
+    <li>items-9</li>
+    <li>items-10</li>
+    <li>items-11</li>
+    <li>items-12</li>
+    <li>items-13</li>
+    <li>items-14</li>
+    <li>items-15</li>
+    <li>items-16</li>
+</ul>
+
+    </div>
+</body>
+</html>
